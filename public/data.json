@@ -1,0 +1,234 @@
+{
+  "company": {
+    "name": "HKServices",
+    "tagline": "Premium Car Services at Your Doorstep",
+    "phone": "+91 98765 43210",
+    "email": "contact@hkservices.com",
+    "address": "Serving Delhi, Haryana, Punjab, Faridabad & NCR"
+  },
+  "navigation": [
+    { "id": "home", "label": "Home", "href": "#home" },
+    { "id": "services", "label": "Services", "href": "#services" },
+    { "id": "about", "label": "About Us", "href": "#about" },
+    { "id": "contact", "label": "Contact", "href": "#contact" },
+    { "id": "terms", "label": "Terms & Conditions", "href": "#terms" }
+  ],
+  "hero": {
+    "title": "Premium Car Services at Your Doorstep",
+    "subtitle": "Experience luxury, reliability, and convenience with our comprehensive car solutions across Delhi NCR",
+    "cta": [
+      { "label": "Book Ride", "type": "primary", "href": "#services" },
+      { "label": "View Services", "type": "secondary", "href": "#services" }
+    ]
+  },
+  "cars": [
+    {
+      "id": 1,
+      "name": "Luxury Sedan",
+      "model": "Mercedes E-Class / BMW 5 Series",
+      "image": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=800&q=80",
+      "pricePerKm": 20,
+      "availability": ["Delhi", "Haryana", "Punjab", "Faridabad", "Gurgaon"],
+      "features": ["Premium Comfort", "Professional Driver", "AC", "GPS Enabled"]
+    },
+    {
+      "id": 2,
+      "name": "Executive SUV",
+      "model": "Toyota Fortuner / Ford Endeavour",
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&q=80",
+      "pricePerKm": 18,
+      "availability": ["Delhi", "Haryana", "Punjab", "Faridabad", "Noida"],
+      "features": ["Spacious", "7 Seater", "AC", "Entertainment System"]
+    },
+    {
+      "id": 3,
+      "name": "Business Class",
+      "model": "Honda City / Hyundai Verna",
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&q=80",
+      "pricePerKm": 15,
+      "availability": ["Delhi", "Haryana", "Faridabad", "Ghaziabad"],
+      "features": ["Comfortable", "Fuel Efficient", "AC", "Music System"]
+    },
+    {
+      "id": 4,
+      "name": "Economy Hatchback",
+      "model": "Maruti Swift / Hyundai i20",
+      "image": "https://images.unsplash.com/photo-1552519507-0b9b841685c6?w=800&q=80",
+      "pricePerKm": 12,
+      "availability": ["Delhi", "Faridabad", "Gurgaon", "Noida"],
+      "features": ["Budget Friendly", "Compact", "AC", "GPS"]
+    },
+    {
+      "id": 5,
+      "name": "Premium MPV",
+      "model": "Toyota Innova Crysta",
+      "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80",
+      "pricePerKm": 16,
+      "availability": ["Delhi", "Haryana", "Punjab", "Faridabad", "Gurgaon", "Noida"],
+      "features": ["Family Friendly", "8 Seater", "Luxury Interior", "Entertainment"]
+    },
+    {
+      "id": 6,
+      "name": "Compact SUV",
+      "model": "Hyundai Creta / Kia Seltos",
+      "image": "https://images.unsplash.com/photo-1602630172437-c0d79a4fd6c4?w=800&q=80",
+      "pricePerKm": 14,
+      "availability": ["Delhi", "Haryana", "Faridabad", "Gurgaon"],
+      "features": ["Modern Design", "Tech Features", "AC", "Sunroof"]
+    }
+  ],
+  "cleaningPackages": [
+    {
+      "id": 1,
+      "name": "Essential Wash",
+      "price": 199,
+      "popular": false,
+      "features": [
+        "Outer body wash",
+        "Soap cleaning",
+        "Expert polish",
+        "Tyre cleaning",
+        "Window cleaning"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Deep Clean",
+      "price": 499,
+      "popular": true,
+      "features": [
+        "Complete outer body wash",
+        "Deep cleaning",
+        "Full body polish",
+        "Underbody wash",
+        "Alloy wheel polish",
+        "Dashboard cleaning"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Premium Shine",
+      "price": 999,
+      "popular": false,
+      "features": [
+        "Vacuum deep clean",
+        "Interior polish",
+        "Exterior polish",
+        "Engine bay cleaning",
+        "Wax coating",
+        "Tyre shine",
+        "Air freshener"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Ultimate Care",
+      "price": 1999,
+      "popular": false,
+      "features": [
+        "Complimentary pick & drop",
+        "Vacuum deep clean",
+        "Full interior & exterior polish",
+        "Ceramic coating",
+        "Foot mat paper",
+        "Complimentary Godrej fragrance",
+        "Headlight restoration",
+        "30-day shine guarantee"
+      ]
+    }
+  ],
+  "dryCleanPackages": [
+    {
+      "id": 1,
+      "name": "Basic Interior",
+      "price": 299,
+      "description": "Interior vacuum cleaning only (seats not cleaned)",
+      "features": [
+        "Vacuum cleaning floor",
+        "Vacuum cleaning dashboard",
+        "Vacuum cleaning door panels",
+        "Basic dust removal"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Premium Interior",
+      "price": 599,
+      "description": "Complete interior cleaning including seats, mats, and full interior polish",
+      "features": [
+        "Complete seat cleaning",
+        "Mat deep cleaning",
+        "Full interior polish",
+        "Dashboard detailing",
+        "Door panel cleaning",
+        "Leather conditioning",
+        "Odor removal treatment"
+      ]
+    }
+  ],
+  "about": {
+    "title": "About HKServices",
+    "description": "HKServices is your trusted partner for premium car services across North India. With years of experience in the automotive service industry, we pride ourselves on delivering exceptional quality and customer satisfaction.",
+    "mission": "Our mission is to provide reliable, affordable, and premium car services that exceed customer expectations. We combine professional expertise with cutting-edge technology to ensure your vehicle receives the best care possible.",
+    "values": [
+      {
+        "title": "Professional Excellence",
+        "description": "Certified technicians and trained chauffeurs dedicated to quality service"
+      },
+      {
+        "title": "Customer First",
+        "description": "Your satisfaction is our priority. We go the extra mile to ensure you're happy"
+      },
+      {
+        "title": "Affordable Luxury",
+        "description": "Premium services at competitive prices, making luxury accessible to everyone"
+      },
+      {
+        "title": "Wide Coverage",
+        "description": "Serving Delhi, Haryana, Punjab, Faridabad, and entire NCR region"
+      }
+    ],
+    "stats": [
+      { "value": "10,000+", "label": "Happy Customers" },
+      { "value": "50,000+", "label": "Rides Completed" },
+      { "value": "15,000+", "label": "Cars Cleaned" },
+      { "value": "4.9/5", "label": "Customer Rating" }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
+    "phone": "+91 98765 43210",
+    "email": "contact@hkservices.com",
+    "whatsapp": "+91 98765 43210",
+    "address": "Sector 18, Faridabad, Haryana 121002",
+    "hours": "Mon - Sat: 8:00 AM - 10:00 PM | Sun: 9:00 AM - 8:00 PM",
+    "cities": ["Delhi", "Faridabad", "Gurgaon", "Noida", "Ghaziabad", "Haryana", "Punjab"]
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "lastUpdated": "February 2026",
+    "sections": [
+      {
+        "heading": "Service Agreement",
+        "content": "By using HKServices, you agree to our terms and conditions. All bookings are subject to availability and confirmation. Prices are subject to change without prior notice."
+      },
+      {
+        "heading": "Booking & Cancellation",
+        "content": "Bookings can be cancelled up to 2 hours before the scheduled time for a full refund. Cancellations within 2 hours will incur a 50% cancellation fee. No-shows will be charged in full."
+      },
+      {
+        "heading": "Payment Terms",
+        "content": "We accept cash, UPI, cards, and digital wallets. Payment is due at the completion of service. For car cleaning services, advance payment may be required."
+      },
+      {
+        "heading": "Liability",
+        "content": "While we take utmost care of your vehicle, HKServices is not responsible for pre-existing damages or personal belongings left in the vehicle. Please remove all valuables before service."
+      },
+      {
+        "heading": "Service Quality",
+        "content": "We guarantee professional service quality. If you're not satisfied, please contact us within 24 hours and we'll make it right."
+      }
+    ]
+  }
+}
